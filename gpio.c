@@ -3,32 +3,30 @@
 void MX_GPIO_Init(void)
 {
 <<<<<<< HEAD
-	/* -----LED----- */						// ¿ªLEDÊ±ÖÓ
+	/* -----LED----- */						// å¼€LEDæ—¶é’Ÿ
 	rcu_periph_clock_enable(LED_CLK);
 =======
-	/* -----LED----- */						// ¸ù¾İĞèÇó¿ªÊ±ÖÓ
+	/* -----LED----- */						// æ ¹æ®éœ€æ±‚å¼€æ—¶é’Ÿ
 	// rcu_periph_clock_enable(RCU_GPIOA);		
 	// rcu_periph_clock_enable(RCU_GPIOB);
 	// rcu_periph_clock_enable(RCU_GPIOC);
 	rcu_periph_clock_enable(RCU_GPIOD);
 	// rcu_periph_clock_enable(RCU_GPIOE);
->>>>>>> 3544e174159ed572c07e6253adff3c80d79507f7
 
-	// ³õÊ¼»¯LED¶Ë¿Ú£¬ÅúÁ¿´¦Àí	GPIOD¸ù¾İLED¶Ë¿Ú½øĞĞ¸ü»»
+
+	// åˆå§‹åŒ–LEDç«¯å£ï¼Œæ‰¹é‡å¤„ç†	GPIODæ ¹æ®LEDç«¯å£è¿›è¡Œæ›´æ¢
 	gpio_mode_set(GPIOD, GPIO_MODE_OUTPUT, GPIO_PUPD_NONE, 
 				 LED1_Pin | LED2_Pin | LED3_Pin | LED4_Pin | LED5_Pin | LED6_Pin);
 	gpio_output_options_set(GPIOD, GPIO_OTYPE_PP, GPIO_OSPEED_50MHZ, 
 							LED1_Pin | LED2_Pin | LED3_Pin | LED4_Pin | LED5_Pin | LED6_Pin);
-	gpio_bit_reset(GPIOD, LED1_Pin | LED2_Pin | LED3_Pin | LED4_Pin | LED5_Pin | LED6_Pin);	// ³õÊ¼»¯ÎªµÍµçÆ½£¬LEDÃğ
+	gpio_bit_reset(GPIOD, LED1_Pin | LED2_Pin | LED3_Pin | LED4_Pin | LED5_Pin | LED6_Pin);	// åˆå§‹åŒ–ä¸ºä½ç”µå¹³ï¼ŒLEDç­
 
-<<<<<<< HEAD
-	/* -----KEY----- */						// ¿ªKEYÊ±ÖÓ
+
+	/* -----KEY----- */						// å¼€KEYæ—¶é’Ÿ
 	rcu_periph_clock_enable(KEY_CLK);
 	
-	// ³õÊ¼»¯KEY¶Ë¿Ú
+	// åˆå§‹åŒ–KEYç«¯å£
 	gpio_mode_set(GPIOD, GPIO_MODE_INPUT, GPIO_PUPD_PULLUP,
-                 KEY1_Pin | KEY2_Pin | KEY3_Pin | KEY4_Pin | KEY5_Pin | KEY6_Pin);		//ÅäÖÃGPIOÄ£Ê½ÎªÊäÈë
+                 KEY1_Pin | KEY2_Pin | KEY3_Pin | KEY4_Pin | KEY5_Pin | KEY6_Pin);		//é…ç½®GPIOæ¨¡å¼ä¸ºè¾“å…¥
 	
-=======
->>>>>>> 3544e174159ed572c07e6253adff3c80d79507f7
 }
